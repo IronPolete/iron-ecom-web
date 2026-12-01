@@ -327,7 +327,6 @@ h1{font-size:28px}
     </div>
     <div class="cta"><a class="btn" href="#llamada">Quiero mi llamada gratis ↓</a></div>
   </div>
-  <div class="marq"><div class="mt" id="m2" style="animation-direction:reverse"></div></div>
 </section>
 
 <section id="llamada" aria-labelledby="bk-t">
@@ -383,7 +382,6 @@ h1{font-size:28px}
   const shot = s => `<div class="shot"><div class="ph"><svg><use href="#graph"/></svg></div><img src="${esc(s.img)}" alt="${esc(s.t+': '+s.d)}" loading="lazy" onerror="this.remove()"${s.fit ? ` style="object-fit:${s.fit};object-position:top"` : ""}><p><b>${esc(s.t)}:</b> ${esc(s.d)}</p></div>`;
   const loop = a => { const h = a.map(shot).join(""); return h + h; };
   document.getElementById("m1").innerHTML = loop(SHOTS);
-  document.getElementById("m2").innerHTML = loop([...SHOTS].reverse());
 
   const card = document.getElementById("card");
   const S = {step:0, a:[], name:"", email:"", tel:"", ok:false};
